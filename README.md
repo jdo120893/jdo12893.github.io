@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=200&section=header&text=JUNG%20DONG%20WOOK&fontSize=70&animation=fadeIn&fontAlignY=35)
+
 
 
 
